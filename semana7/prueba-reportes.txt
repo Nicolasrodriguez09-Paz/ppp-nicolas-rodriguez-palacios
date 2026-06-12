@@ -1,0 +1,11 @@
+Cuando se consulta GET /reportes, el servidor responde con una 
+lista en formato JSON con todos los reportes registrados.
+
+Ejemplo de respuesta:
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
